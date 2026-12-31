@@ -1,0 +1,8 @@
+
+*
+!Dockerfile
+!requirements.txt
+!predict.py
+!models/
+models/*
+!models/ems_hourly_model.joblib
