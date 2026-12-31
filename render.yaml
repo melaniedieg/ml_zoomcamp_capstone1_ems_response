@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: ml-zoomcamp-capstone1-ems-response
+    runtime: docker
+    plan: free
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: "8000"

@@ -234,3 +234,13 @@ vehicle availability, and probabilistic forecasting methods.
 
 This is an educational research project using public data, not a
 production emergency dispatch or resource allocation system.
+
+## Deployment Reproducibility
+
+The included render.yaml defines the Docker web service configuration.
+To recreate the deployment, connect this repository to Render using a
+Blueprint or create a Docker web service with the equivalent settings.
+
+The existing deployment was configured through the Render dashboard.
+Inference was also verified in a fresh Python virtual environment,
+with no dependency conflicts reported by pip check.
